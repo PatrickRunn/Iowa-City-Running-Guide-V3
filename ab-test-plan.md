@@ -16,8 +16,7 @@ WEBPAGE:
 Before starting, I will generate and save a shuffled trial schedule with 50 A assignments and 50 B assignments. I will follow that order. The primary outcome is whether each AI visitor says it would click: YES = 1 and NO = 0. I will save the exact response and reasoning for every trial.
 
 5. Sample size and timing
-I will run 100 independent trials, 50 for each version, launch by November 17, and finish by November 24, 2026. I will not stop early, remove inconvenient responses, or revise the hypothesis after seeing results.
-
+I will run 100 independent trials, 50 for each version. My original completion date was November 24, 2026. Due to delays in data collection, I revised the expected completion date to December 1, 2026. The sample size, hypothesis, and testing procedures remain unchanged. I will not stop early, remove inconvenient responses, or revise the hypothesis after seeing results.
 6. Analysis and decision rule
 I will compare the YES percentages for A and B, calculate B minus A in percentage points, and use a two-proportion test (or an exact test if appropriate) at a 0.05 significance level. The hypothesis receives statistical support only if B has a higher YES rate and p < 0.05. I will report nonsignificant results as well. AI-stated intentions are not actual human clicks.
 
